@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/Main.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/LoginFrame.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/Database.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/UserDAO.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/DashboardFrame.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/Item.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/Installment.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/CreateUserDialog.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/MySqlDatabase.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/User.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/Payment.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/InstallmentDAO.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/Customer.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/CustomerDAO.java</file>
+            <file>file:/D:/xampp/htdocs/hannahproject/src/ItemDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
